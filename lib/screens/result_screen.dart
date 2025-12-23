@@ -2,11 +2,7 @@ import 'package:flutter/material.dart';
 import '../data/questions.dart';
 
 class ResultScreen extends StatelessWidget {
-  const ResultScreen({
-    super.key,
-    required this.onRestart,
-    required this.score,
-  });
+  const ResultScreen({super.key, required this.onRestart, required this.score});
 
   final void Function() onRestart;
   final int score;
